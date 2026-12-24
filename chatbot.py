@@ -21,9 +21,6 @@ while True:
     elif "how are you" in msg:
         print("Bot: I am fine! How can I help you?")
 
-    elif "your name" in msg:
-        print("Bot: My name is Smart AI Chatbot.")
-
     elif "time" in msg:
         print("Bot: Current time is", datetime.now().strftime("%H:%M:%S"))
 
