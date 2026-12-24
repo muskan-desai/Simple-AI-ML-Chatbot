@@ -1,69 +1,39 @@
-# Simple-AI-ML-Chatbot
+# Smart AI Chatbot
 
-AI-Based Simple Chatbot Using Python
+## Introduction
+This is a simple Smart AI Chatbot developed using Python. It gives predefined responses to user questions.
 
-Introduction
-
-This is a simple text-based chatbot developed using Python. It interacts with users and gives predefined responses.
-
-Objectives
-
-- Understand basic chatbot working.
-- Use Python programming concepts.
-- Accept user input.
-- Provide suitable responses.
-
-Features
-
+## Features
 - Greets the user.
-- Responds to greetings.
-- Handles thanks and goodbyes.
-- Supports continuous conversation.
-- Handles unknown inputs.
+- Answers greetings.
+- Tells current time.
+- Tells today's date.
+- Provides Python information.
+- Responds to thanks.
+- Exits when the user types bye.
 
-Technologies Used
-
+## Technologies Used
 - Python 3
+- GitHub
 - Visual Studio Code
-- Git and GitHub
 
-Python Concepts Used
-
+## Python Concepts Used
 - Variables
 - Input and Output
-- If-elif-else statements
+- If-elif-else
 - While loop
 - String functions
+- Datetime module
 
-How to Run
-
+## How to Run
 1. Install Python 3.
-2. Open the project in VS Code.
-3. Open the terminal.
-4. Run the command:
+2. Open chatbot.py.
+3. Run the command:
 
-"python chatbot.py"
+python chatbot.py
 
-Sample Output
+## Output
+The chatbot welcomes the user and responds to different messages.
 
-Welcome to AI Chatbot!
-
-Enter your name: Rahul
-
-Hello Rahul! How can I help you?
-
-You: hi
-
-Chatbot: Hello! How are you?
-
-You: thanks
-
-Chatbot: You're welcome!
-
-You: bye
-
-Chatbot: Goodbye! Have a nice day.
-
-Conclusion
-
-This project demonstrates the basic working of a text-based chatbot using Python programming.
+## Conclusion
+This project demonstrates a simple interactive chatbot using Python.
